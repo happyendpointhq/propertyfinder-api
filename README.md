@@ -155,6 +155,19 @@ const listings = await get('/search-buy', { location_id: '1', price_max: 2000000
 
 ---
 
+## No-code scrapers on Apify
+
+Prefer a form to code? We publish two Property Finder scrapers on the Apify Store. Fill in the input, run it once or on a schedule, and export the results as JSON, CSV or Excel. Runs are billed to your own Apify account. For live data inside an app, use this API.
+
+| Actor | What it collects |
+|---|---|
+| [Propertyfinder Scraper](https://apify.com/happyendpoint/propertyfinder-scraper) | Collect UAE property details from Property Finder by URL: price, agent, broker, unit number, features and location. No proxies needed. |
+| [Propertyfinder Property Search](https://apify.com/happyendpoint/propertyfinder-property-search) | Propertyfinder scraper & UAE property API: search live Propertyfinder listings in Dubai, Abu Dhabi and across the UAE to buy or rent, commercial and new projects. Filter by location, price, size, bedrooms, bathrooms, furnishing and completion status. Real-time data, no proxies. Bayut alternative. |
+
+How to run an actor, step by step: [Apify actors by Happy Endpoint](https://happyendpoint.com/apify-actors?utm_source=github&utm_medium=readme&utm_campaign=propertyfinder-api). All 59 of our actors, for 27 platforms: [happyendpoint-apify-actors](https://github.com/happyendpointhq/happyendpoint-apify-actors).
+
+---
+
 ## Using this API from Claude, Cursor, or another MCP client
 
 RapidAPI hosts an MCP server, so you can query this API from an AI assistant
